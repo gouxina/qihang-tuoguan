@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f1e4">
+  <title>启航精品托管 · 2027 寒假成长营</title>
+  <meta name="description" content="启航精品托管寒假成长营：每天 1 小时趣味体能、食育面点与创意手工、作业辅导与新课预习。1月8日—1月29日，周六日休息，12月30日前报名赠价值280元材料包一份。">
+  <meta property="og:title" content="启航精品托管 · 2027 寒假成长营">
+  <meta property="og:description" content="让孩子动起来、做出来、学进去。运动、动手、学习一站式寒假成长体验。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/gallery-butterfly.jpg">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="apple-touch-icon" href="assets/logo-mark.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <img src="assets/logo-mark.png" alt="" width="58" height="60">
+    <p id="pageLoaderText">正在准备寒假成长营…</p>
+  </div>
+
+  <!-- 图标库 -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15"/><path d="M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3h3L11 7.4l-2 1.6a15 15 0 0 0 6 6l1.6-2L21 14.5v3A2.5 2.5 0 0 1 18.5 20 15.5 15.5 0 0 1 4 5.5 2.5 2.5 0 0 1 6.5 3z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 7.5A4.5 4.5 0 0 1 8.5 3h3A4.5 4.5 0 0 1 16 7.5v1A4.5 4.5 0 0 1 11.5 13h-2L6 16v-3.4A4.5 4.5 0 0 1 4 9z"/><path d="M15.2 10A4.3 4.3 0 0 1 20 14.2v1a4.3 4.3 0 0 1-2.2 3.8V22l-3.2-2.2h-1.2A4.3 4.3 0 0 1 9.3 15.6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13"/><path d="M4 12h16"/><path d="M12 8s-1.3-5-4.7-5A2.5 2.5 0 0 0 7 8z"/><path d="M12 8s1.3-5 4.7-5A2.5 2.5 0 0 1 17 8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 6.9l17.4 10.2M20.7 6.9L3.3 17.1"/><path d="M9.2 4.2L12 6l2.8-1.8M9.2 19.8L12 18l2.8 1.8M3.9 10.2l.3-3.1 3-1M20.1 13.8l-.3 3.1-3 1M20.1 10.2l-.3-3.1-3-1M3.9 13.8l.3 3.1 3 1"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3l1.7 4.8L17.5 9.5l-4.8 1.7L11 16l-1.7-4.8L4.5 9.5l4.8-1.7z"/><path d="M18.5 14l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.6 3.5 9.4A4.8 4.8 0 0 1 12 6.4a4.8 4.8 0 0 1 8.5 3c0 6.2-8.5 11.1-8.5 11.1z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.2c0 4.6-3.2 8-7.5 9.8-4.3-1.8-7.5-5.2-7.5-9.8V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.5"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 20v-1.4A4.6 4.6 0 0 1 8.1 14h1.8a4.6 4.6 0 0 1 4.6 4.6V20"/><circle cx="17" cy="9" r="2.3"/><path d="M16.2 14.2h.7a3.6 3.6 0 0 1 3.6 3.6V20"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v15.3M8 7.2h8M8 11h6"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.5-3.4 2 2 0 0 1 1.5-3.3h1.5A2.3 2.3 0 0 0 20 12.1 9 9 0 0 0 12 3z"/><circle cx="7.7" cy="10.2" r="1"/><circle cx="10.3" cy="6.8" r="1"/><circle cx="14.8" cy="6.9" r="1"/><circle cx="17.2" cy="10.1" r="1"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.5 2.5L4.5 14H11l-.7 7.5L19.5 10H13z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 6.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 1.8"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.5 6.5C6 7.4 4 10 4 13.6V18h5.4v-5.2H6.8c.1-2 1.2-3.3 3.3-3.9zM20 6.5c-3.5.9-5.5 3.5-5.5 7.1V18h5.4v-5.2h-2.6c.1-2 1.2-3.3 3.3-3.9z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="启航精品托管 · 回到顶部">
+        <img class="brand-logo" id="brandLogo" src="assets/logo-mark.png" alt="" width="42" height="43">
+        <span class="brand-text">
+          <strong id="brandName">启航精品托管</strong>
+          <small>QIHANG · 假期成长营</small>
+        </span>
+      </a>
+
+      <div class="mode-switch" role="group" aria-label="浏览模式">
+        <button class="mode-btn is-active" type="button" data-mode="holiday" aria-pressed="true">寒暑期成长营</button>
+        <button class="mode-btn" type="button" data-mode="daily">日常托管 <span>筹备中</span></button>
+      </div>
+
+      <nav class="main-nav" aria-label="主要导航">
+        <a href="#pillars">三大板块</a>
+        <a href="#day">一日安排</a>
+        <a href="#gallery">课堂作品</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="header-cta" type="button" data-open-wechat>
+          <svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>
+          微信咨询
+        </button>
+        <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <span class="mobile-menu-brand"><img src="assets/logo-mark.png" alt="" width="30" height="31"> 启航精品托管</span>
+      <button class="menu-close" type="button" data-close-menu aria-label="关闭菜单">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="mobile-menu-body">
+      <p class="mobile-menu-label">浏览模式</p>
+      <div class="mode-switch mobile-mode-switch" role="group" aria-label="浏览模式">
+        <button class="mode-btn is-active" type="button" data-mode="holiday" aria-pressed="true">寒暑期成长营</button>
+        <button class="mode-btn" type="button" data-mode="daily">日常托管 <span>筹备中</span></button>
+      </div>
+      <nav class="mobile-nav" aria-label="移动端导航">
+        <a href="#pillars"><span>01</span>三大核心板块</a>
+        <a href="#day"><span>02</span>一日安排</a>
+        <a href="#gallery"><span>03</span>课堂作品</a>
+        <a href="#enroll"><span>04</span>报名与福利</a>
+        <a href="#faq"><span>05</span>常见问题</a>
+        <a href="#contact"><span>06</span>联系翟老师</a>
+      </nav>
+      <div class="mobile-menu-cta">
+        <button class="btn btn-primary btn-block" type="button" data-open-wechat>
+          <svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>
+          微信咨询翟老师
+        </button>
+        <a class="mobile-phone-link" id="mobilePhoneLink" href="tel:13582840655">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <span>13582840655</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="menu-scrim" id="menuScrim" hidden></div>
+
+  <main id="main">
+    <!-- 首屏 -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-decor" aria-hidden="true">
+        <div class="hero-sun"></div>
+        <svg class="hero-wave hero-wave--one" viewBox="0 0 1440 240" preserveAspectRatio="none"><path d="M0 160C230 50 390 225 640 130S1040 20 1440 150V240H0Z"/></svg>
+        <svg class="hero-wave hero-wave--two" viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0 90C290 195 490 20 760 95S1160 200 1440 80V200H0Z"/></svg>
+        <span class="snowflake snowflake--1"><svg><use href="#i-snow"></use></svg></span>
+        <span class="snowflake snowflake--2"><svg><use href="#i-snow"></use></svg></span>
+        <span class="snowflake snowflake--3"><svg><use href="#i-snow"></use></svg></span>
+        <span class="snowflake snowflake--4"><svg><use href="#i-snow"></use></svg></span>
+        <span class="snowflake snowflake--5"><svg><use href="#i-snow"></use></svg></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow" id="heroEyebrow"><span class="pulse-dot"></span><span></span></div>
+          <h1 class="hero-title" id="heroTitle"></h1>
+          <p class="hero-lead" id="heroLead"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">
+              预约寒假名额
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn-text" href="#gallery">
+              看看课堂作品
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+          </div>
+          <p class="hero-note" id="heroPromoNote"></p>
+          <div class="hero-rule" aria-hidden="true">
+            <svg class="icon"><use href="#i-sparkles"></use></svg>
+            <span>小班化看管 · 材料提前筛选 · 老师全程陪同</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-art-backdrop" aria-hidden="true"></div>
+          <figure class="hero-photo-main">
+            <img src="assets/gallery-butterfly.jpg" alt="启航课堂学生制作的掐丝珐琅蝴蝶作品" width="1060" height="1470" fetchpriority="high">
+            <figcaption class="hero-photo-caption">真实课堂作品 · 掐丝珐琅</figcaption>
+          </figure>
+          <figure class="hero-photo-small">
+            <img src="assets/gallery-outdoor.jpg" alt="阳光下在户外活动的启航孩子们" width="1050" height="820" loading="lazy">
+            <figcaption>走出教室，动起来</figcaption>
+          </figure>
+          <div class="hero-sticker">
+            <svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg>
+            <span>每天<strong>1 小时</strong>趣味体能</span>
+          </div>
+          <div class="hero-seal" aria-hidden="true">
+            <span>启航</span><span>寒假营</span>
+          </div>
+          <div class="hero-vertical" aria-hidden="true">运动 · 动手 · 学习</div>
+        </div>
+      </div>
+
+      <div class="hero-facts-bar">
+        <div class="container hero-facts" id="heroFacts"></div>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+    </section>
+
+    <!-- 为什么 / 对比 -->
+    <section class="section why" id="why">
+      <div class="container">
+        <header class="section-head why-head">
+          <div>
+            <span class="kicker" id="contrastEyebrow"></span>
+            <h2 id="contrastTitle"></h2>
+          </div>
+          <p id="contrastIntro"></p>
+        </header>
+
+        <div class="contrast-board reveal">
+          <div class="contrast-head">
+            <span id="contrastBeforeLabel"></span>
+            <span></span>
+            <span id="contrastAfterLabel"></span>
+          </div>
+          <div class="contrast-rows" id="contrastRows"></div>
+        </div>
+
+        <div class="section-tail">
+          <a class="btn btn-dark" href="#pillars">
+            看看三大核心板块
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三大核心板块 -->
+    <section class="section pillars" id="pillars">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">三大核心板块</span>
+          <h2>运动 · 动手 · 学习，<br>一个寒假，三种成长。</h2>
+          <p>每天都有新体验，动静交替。玩得充实，也学得踏实。</p>
+        </header>
+        <div class="pillars-list" id="pillarsList"></div>
+      </div>
+    </section>
+
+    <!-- 一日安排 -->
+    <section class="section day" id="day">
+      <div class="day-glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--light">
+          <span class="kicker" id="dayEyebrow"></span>
+          <h2 id="dayTitle"></h2>
+          <p id="dayIntro"></p>
+        </header>
+        <div class="day-timeline" id="dayTimeline"></div>
+        <p class="day-note" id="dayNote"></p>
+      </div>
+    </section>
+
+    <!-- 四个安心 -->
+    <section class="section advantages" id="advantages">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <span class="kicker" id="advantagesEyebrow"></span>
+          <h2 id="advantagesTitle"></h2>
+          <p id="advantagesIntro"></p>
+        </header>
+        <div class="adv-grid" id="advantageGrid"></div>
+      </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section-head gallery-head">
+          <div>
+            <span class="kicker" id="galleryEyebrow"></span>
+            <h2 id="galleryTitle"></h2>
+          </div>
+          <p id="galleryIntro"></p>
+        </header>
+
+        <div class="gallery-filters" id="galleryFilters" role="group" aria-label="作品分类"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <p class="gallery-empty" id="galleryEmpty" hidden>这一分类的作品正在整理，欢迎先咨询翟老师了解课堂内容。</p>
+
+        <div class="gallery-foot">
+          <p><span>每一件作品，都是一次“我能行”。</span>想让孩子也来试一试？</p>
+          <a class="btn btn-outline-dark" href="#contact">咨询寒假名额
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 报名 & 福利 -->
+    <section class="section enroll" id="enroll">
+      <div class="enroll-watermark" aria-hidden="true">280</div>
+      <div class="container enroll-grid">
+        <div class="enroll-copy">
+          <span class="kicker kicker--light">报名信息</span>
+          <h2>把寒假安排好，<br>开学更有底气。</h2>
+          <p>寒假成长营正在招生。名额与具体年级安排，请咨询翟老师。</p>
+          <div class="enroll-facts" id="enrollFacts"></div>
+        </div>
+        <div class="enroll-ticket" id="enrollTicket"></div>
+      </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-aside">
+          <span class="kicker" id="faqEyebrow"></span>
+          <h2 id="faqTitle"></h2>
+          <p id="faqIntro"></p>
+          <div class="faq-ask">
+            <div class="faq-ask-avatar">
+              <svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>
+            </div>
+            <div>
+              <strong>还有别的问题？</strong>
+              <p>直接问翟老师，会更清楚。</p>
+            </div>
+            <button class="btn btn-primary btn-small" type="button" data-open-wechat>问老师</button>
+          </div>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact" id="contact">
+      <div class="contact-decor" aria-hidden="true">
+        <div class="contact-sun"></div>
+        <svg class="contact-wave" viewBox="0 0 1440 220" preserveAspectRatio="none"><path d="M0 120C260 20 470 190 720 100S1170 30 1440 130V220H0Z"/></svg>
+      </div>
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="kicker" id="contactEyebrow"></span>
+          <h2 id="contactTitle"></h2>
+          <p id="contactBody"></p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="method-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+              <div class="method-text">
+                <span>电话咨询</span>
+                <a class="method-value" id="contactPhone" href="tel:13582840655">13582840655</a>
+                <small id="contactTeacher">翟老师</small>
+              </div>
+              <button class="copy-btn" type="button" data-copy-phone aria-label="复制电话号码">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <span>复制</span>
+              </button>
+            </div>
+            <div class="contact-method">
+              <span class="method-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+              <div class="method-text">
+                <span>微信咨询</span>
+                <button class="method-value method-value--button" type="button" data-open-wechat id="contactWechatName">启航驿站</button>
+                <small>扫码或点击，添加翟老师微信</small>
+              </div>
+              <button class="copy-btn copy-btn--arrow" type="button" data-open-wechat aria-label="打开微信二维码">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </button>
+            </div>
+            <div class="contact-method">
+              <span class="method-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <div class="method-text">
+                <span>所在地区</span>
+                <strong class="method-value" id="contactRegion">河北 · 唐山</strong>
+                <small id="contactPlaceNote">详细地址请联系老师</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-prep">
+            <p class="contact-prep-title"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg><span id="prepTitle">咨询前，可以准备好</span></p>
+            <div class="prep-tags" id="prepItems"></div>
+          </div>
+        </div>
+
+        <div class="contact-visual">
+          <div class="qr-card">
+            <span class="qr-tape" aria-hidden="true"></span>
+            <button class="qr-button" type="button" data-open-wechat aria-label="放大查看翟老师微信二维码">
+              <img id="contactQr" src="assets/wechat-qr.jpg" alt="翟老师微信二维码" width="724" height="724" loading="lazy">
+              <span class="qr-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
+            </button>
+            <div class="qr-caption">
+              <span class="qr-kicker">微信扫码 · 添加</span>
+              <strong id="qrTeacher">翟老师</strong>
+              <p><span id="qrWechatName">启航驿站</span> · <span id="qrPhone">13582840655</span></p>
+              <button class="qr-link" type="button" data-open-wechat>点击放大二维码</button>
+            </div>
+          </div>
+          <div class="contact-stamp" aria-hidden="true">欢迎<br>咨询</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <img src="assets/logo-mark.png" alt="" width="38" height="39">
+            <strong id="footerBrand">启航精品托管</strong>
+          </div>
+          <p id="footerTagline">运动 · 动手 · 学习，一站式假期成长</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">快速导航</span>
+          <a href="#pillars">三大核心板块</a>
+          <a href="#day">一日安排</a>
+          <a href="#gallery">课堂作品</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">联系咨询</span>
+          <a id="footerPhone" href="tel:13582840655"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg> 13582840655</a>
+          <button type="button" data-open-wechat><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> 微信咨询翟老师</button>
+          <span class="footer-region" id="footerRegion">河北 · 唐山</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footerYear">2026</span> <span id="footerBrand2">启航精品托管</span> · 让每个假期都有成长</span>
+        <span class="footer-meta">页面内容与图片由启航精品托管提供</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 桌面端悬浮咨询 -->
+  <button class="float-consult" type="button" data-open-wechat aria-label="微信咨询翟老师">
+    <span class="float-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+    <span>预约咨询</span>
+  </button>
+
+  <!-- 移动端固定咨询栏 -->
+  <div class="mobile-cta">
+    <a class="btn btn-outline-dark btn-mobile" id="mobileCallLink" href="tel:13582840655">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+      <span>电话咨询</span>
+    </a>
+    <button class="btn btn-primary btn-mobile" type="button" data-open-wechat>
+      <svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>
+      微信咨询
+    </button>
+  </div>
+
+  <!-- 微信二维码弹窗 -->
+  <dialog class="modal wechat-dialog" id="wechatDialog" aria-labelledby="wechatModalTitle">
+    <button class="modal-close" type="button" data-close-dialog aria-label="关闭">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="wechat-modal">
+      <div class="wechat-modal-qr">
+        <img id="modalQr" src="assets/wechat-qr.jpg" alt="翟老师微信二维码" width="724" height="724">
+        <span>长按识别二维码</span>
+      </div>
+      <div class="wechat-modal-copy">
+        <span class="kicker">微信咨询</span>
+        <h3 id="wechatModalTitle">扫码添加翟老师</h3>
+        <p class="wechat-modal-note">备注“孩子年级 + 寒假营”，老师可以更快了解孩子的情况。</p>
+        <div class="wechat-id-line">
+          <span>微信名称</span>
+          <strong id="modalWechatName">启航驿站</strong>
+        </div>
+        <a class="btn btn-primary btn-block" id="modalPhone" href="tel:13582840655">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+          <span>拨打 13582840655</span>
+        </a>
+        <button class="btn btn-outline-dark btn-block" type="button" data-copy-phone>
+          <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+          复制电话号码
+        </button>
+        <p class="wechat-fallback">二维码无法识别时，请直接拨打上方电话联系<span id="modalTeacher">翟老师</span>。</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 日常托管 / 筹备中弹窗 -->
+  <dialog class="modal coming-dialog" id="comingDialog" aria-labelledby="comingTitle">
+    <button class="modal-close" type="button" data-close-dialog aria-label="关闭">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="coming-inner">
+      <span class="coming-badge" id="comingBadge">日常托管 · 筹备中</span>
+      <span class="coming-kicker" id="comingEyebrow">启航精品托管 · 日常托管</span>
+      <h3 id="comingTitle">日常托管，正在认真筹备中</h3>
+      <p id="comingBody"></p>
+      <p class="coming-note" id="comingNote"></p>
+      <div class="coming-actions">
+        <button class="btn btn-primary" type="button" data-close-dialog>先看寒假成长营</button>
+        <button class="btn btn-outline-dark" type="button" data-open-wechat>添加翟老师微信</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 作品大图 -->
+  <dialog class="lightbox" id="galleryDialog" aria-labelledby="lightboxTitle">
+    <button class="lightbox-close" type="button" data-close-dialog aria-label="关闭大图">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="lightbox-inner">
+      <div class="lightbox-image-wrap">
+        <img id="lightboxImage" src="" alt="">
+      </div>
+      <div class="lightbox-meta">
+        <span class="lightbox-tag" id="lightboxTag"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCaption"></p>
+        <span class="lightbox-count" id="lightboxCount"></span>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-prev" type="button" id="lightboxPrev" aria-label="上一张作品">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+    </button>
+    <button class="lightbox-nav lightbox-next" type="button" id="lightboxNext" aria-label="下一张作品">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" popover="manual"></div>
+
+  <noscript>
+    <style>.page-loader{display:none}</style>
+    <div class="noscript">本页面需要启用 JavaScript 才能展示完整内容。您也可以直接联系翟老师：13582840655。</div>
+  </noscript>
+
+  <script>window.QIHANG_CONTENT_URL = './content.json';</script>
+    <script src="app.js" defer></script>
+</body>
+</html>
