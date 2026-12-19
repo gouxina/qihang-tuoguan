@@ -998,7 +998,7 @@ ul, ol {
 .hero-seal {
   position: absolute;
   right: -4px;
-  bottom: 70px;
+  bottom: 18px;
   z-index: 5;
   display: grid;
   grid-template-columns: 1fr 1fr;
